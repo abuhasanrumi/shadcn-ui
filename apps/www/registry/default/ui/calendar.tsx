@@ -54,11 +54,15 @@ function Calendar({
         ...classNames,
       }}
       components={{
-        IconLeft: ({ className, ...props }) => (
-          <ChevronLeft className={cn("h-4 w-4", className)} {...props} />
+        PreviousMonthButton: (buttonProps) => (
+          <button {...buttonProps} className="p-2 opacity-70 hover:opacity-100">
+            <ChevronLeft className="h-4 w-4" />
+          </button>
         ),
-        IconRight: ({ className, ...props }) => (
-          <ChevronRight className={cn("h-4 w-4", className)} {...props} />
+        NextMonthButton: (buttonProps) => (
+          <button {...buttonProps} className="p-2 opacity-70 hover:opacity-100">
+            <ChevronRight className="h-4 w-4" />
+          </button>
         ),
       }}
       {...props}
